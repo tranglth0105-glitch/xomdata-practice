@@ -3,7 +3,29 @@
 Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.com/practice).
 
 <!-- xomdata:stats:start -->
-_Not synced yet — connect this repo at [xomdata.com/settings](https://xomdata.com/settings) and hit **Sync**._
+
+**35** problems solved on [Xom Data](https://xomdata.com/practice).
+
+| Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Python | 11 | 0 | 0 | 0 | 11 |
+| SQL | 21 | 3 | 0 | 0 | 24 |
+
+**Recently solved**
+
+- [medium-case-160](https://xomdata.com/practice/medium-case-160) · Medium · 2026-08-17
+- [easy-where-025](https://xomdata.com/practice/easy-where-025) · Easy · 2026-08-17
+- [easy-where-012](https://xomdata.com/practice/easy-where-012) · Easy · 2026-08-17
+- [easy-where-010](https://xomdata.com/practice/easy-where-010) · Easy · 2026-08-17
+- [easy-where-008](https://xomdata.com/practice/easy-where-008) · Easy · 2026-08-17
+- [easy-where-003](https://xomdata.com/practice/easy-where-003) · Easy · 2026-08-17
+- [easy-where-002](https://xomdata.com/practice/easy-where-002) · Easy · 2026-08-17
+- [easy-sum-004](https://xomdata.com/practice/easy-sum-004) · Easy · 2026-08-17
+- [easy-sum-003](https://xomdata.com/practice/easy-sum-003) · Easy · 2026-08-17
+- [easy-sum-001](https://xomdata.com/practice/easy-sum-001) · Easy · 2026-08-17
+
+_Synced 35 solutions · last update 2026-08-17_
+
 <!-- xomdata:stats:end -->
 
 ## About this repo
